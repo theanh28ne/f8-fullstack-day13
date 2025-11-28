@@ -1,0 +1,165 @@
+.nav .drawer-open {
+  display: none;
+}
+/* `xl` applies to x-large devices (large desktops, less than 1400px) */
+@media (max-width: 1399.98px) {
+}
+/*  `lg` applies to large devices (desktops, less than 1200px) */
+@media (max-width: 1199.98px) {
+  .hero .attach-img img:first-of-type {
+    width: calc(370px * 0.85);
+    height: calc(436px * 0.85);
+  }
+  h1.slogan {
+    font-size: 6rem;
+  }
+}
+
+/* `md` applies to medium devices (tablets, less than 992px) */
+@media (max-width: 991.98px) {
+  .nav {
+    position: relative;
+  }
+  .nav .drawer-open {
+    display: block;
+  }
+  .nav > .nav-list {
+    display: block;
+    background-color: rgb(157, 157, 157);
+    position: absolute;
+    top: 30px;
+    left: 0;
+    z-index: 2;
+    opacity: 0;
+    visibility: hidden;
+    max-height: 0;
+    transition-property: opacity, max-height, visibility;
+    transition: 0.3s linear;
+    pointer-events: none;
+    overflow: hidden;
+  }
+  #drawer:checked ~ .nav-list {
+    opacity: 1;
+    max-height: 500px;
+    visibility: visible;
+    pointer-events: auto;
+  }
+  .nav-list .nav-title {
+    display: block;
+    min-width: 200px;
+  }
+  .nav-list li:not(:first-child) .nav-title {
+    border-top: 1px solid rgb(48, 48, 48);
+  }
+  .hero .attach-img img:first-of-type {
+    width: initial;
+    height: initial;
+  }
+  .hero .attach-img .layout1,
+  .hero .attach-img .layout3 {
+    right: 34%;
+  }
+  .hero .attach-img .layout2 {
+    right: 28%;
+  }
+
+  .col-4 .cta p {
+    display: none;
+  }
+  .daily-offer .col-md-12:last-child {
+    gap: 30px;
+  }
+  .menu-content .dish h3:first-of-type {
+    width: 500px;
+  }
+  .contact .info-contact,
+  .contact .open-hours {
+    min-height: 360px;
+  }
+  .chefs p {
+    max-width: 100%;
+  }
+  .news-letter .letter p {
+    max-width: 100%;
+  }
+  .restaurant-info .res-img-1 {
+    width: 100%;
+  }
+}
+/* `sm` applies to small devices (landscape phones, less than 768px) */
+@media (max-width: 767.98px) {
+  .hero .attach-img .layout1,
+  .hero .attach-img .layout3 {
+    right: 12%;
+  }
+  .hero .attach-img .layout2 {
+    right: 5%;
+  }
+  .restaurant-info p,
+  .menu-title p {
+    width: 100%;
+  }
+  .menu-title .menu-list {
+    flex-wrap: wrap;
+  }
+  .popular-title h1,
+  .restaurant-info h1,
+  .chefs h1 {
+    text-align: center;
+  }
+}
+
+/* `sx` applies to x-small devices (portrait phones, less than 576px) */
+@media (max-width: 575.98px) {
+  .cta a {
+    font-size: 1.4rem;
+  }
+  h1 {
+    font-size: 3.4rem;
+  }
+  h1.slogan {
+    font-size: 3.6rem;
+  }
+  h3 {
+    font-size: 2.4rem;
+  }
+  p {
+    font-size: 14px;
+  }
+  .popular-title > p {
+    width: 100%;
+  }
+  .news-letter .letter {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 194px;
+  }
+  .slide .slide-text {
+    font-size: 2.4rem;
+  }
+  .hero .attach-img img:first-of-type {
+    width: calc(370px * 0.75);
+    height: calc(436px * 0.75);
+    margin-left: 5px;
+  }
+  .hero .attach-img img[class*="layout"] {
+    width: calc(80px * 0.85);
+    height: calc(80px * 0.85);
+  }
+  .hero .attach-img .layout1,
+  .hero .attach-img .layout3 {
+    right: 6%;
+  }
+  .hero .attach-img .layout2 {
+    right: 1%;
+  }
+  .hero .attach-img h4 {
+    font-size: 1.8rem;
+    left: -5px;
+  }
+  .daily-dish p {
+    width: 100%;
+    font-size: 13px;
+  }
+}
